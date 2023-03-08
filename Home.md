@@ -10,6 +10,15 @@ Welcome to the qulacs-visualizer wiki!
 
 ## MPLCircuitDrawer
 
+### qubit, layer
+
+![qulacsvis-MPLCircuitDrawer (3)](https://user-images.githubusercontent.com/43127622/223631278-0d46da19-64de-4a13-abd0-9b651dea274b.png)
+
 ### GATE_DEFAULT_{WIDTH, HEIGHT}
 
 ![qulacsvis-MPLCircuitDrawer (1)](https://user-images.githubusercontent.com/43127622/222383153-2581b32a-3525-4d0c-be07-2a0dd9442045.png)
+
+### GATE_MARGIN_{TOP, BOTTOM, LEFT, RIGHT}
+
+![qulacsvis-MPLCircuitDrawer (4)](https://user-images.githubusercontent.com/43127622/223658597-f596d0df-c02d-49ed-bb97-ddca1d341df5.png)
+
