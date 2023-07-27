@@ -10,6 +10,19 @@ Welcome to the qulacs-visualizer wiki!
 
 ## MPLCircuitDrawer
 
+### Debug view
+
+`MPLCircuitDrawer.draw()` method takes `debug` argument.
+
+```py
+    def draw(
+        self, *, debug: bool = False, filename: Optional[str] = None
+    ) -> matplotlib.figure.Figure:
+```
+
+If `debug` is `True`, the axis can be displayed. This will help you in your debugging.
+
+
 ### qubit, layer
 
 ![qulacsvis-MPLCircuitDrawer (3)](https://user-images.githubusercontent.com/43127622/223631278-0d46da19-64de-4a13-abd0-9b651dea274b.png)
@@ -21,4 +34,3 @@ Welcome to the qulacs-visualizer wiki!
 ### GATE_MARGIN_{TOP, BOTTOM, LEFT, RIGHT}
 
 ![qulacsvis-MPLCircuitDrawer (4)](https://user-images.githubusercontent.com/43127622/223658597-f596d0df-c02d-49ed-bb97-ddca1d341df5.png)
-
